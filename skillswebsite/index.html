@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Bloom — Premium Artisan Coffee</title>
+  <meta name="description" content="Brew & Bloom is a premium artisan coffee shop offering handcrafted beverages, freshly baked pastries, and a cozy atmosphere. Visit us today." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-icon"></div>
+    <p class="loader-text">Brewing...</p>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">Brew <span>&</span> Bloom</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="https://wa.me/919999999999?text=Hi!%20I'd%20like%20to%20place%20an%20order." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener" id="nav-whatsapp-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order
+          </a>
+        </li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">
+        <span class="dot"></span>
+        Est. 2018 — Artisan Coffee
+      </div>
+      <h1 id="heroTitle">
+        Where Every<br>Cup Tells a <em>Story</em>
+      </h1>
+      <p class="hero-subtitle" id="heroSubtitle">
+        Handcrafted coffee made from ethically sourced beans, roasted to
+        perfection in our cozy neighborhood café.
+      </p>
+      <div class="hero-cta-group" id="heroCta">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="https://wa.me/919999999999?text=Hi!%20I'd%20like%20to%20place%20an%20order." class="btn btn-whatsapp" target="_blank" rel="noopener" id="hero-whatsapp-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order via WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ MENU ═══ -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header gsap-fade-up">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-title">Crafted With Passion</h2>
+        <p class="section-subtitle">Every drink is a masterpiece, every pastry baked with love.</p>
+      </div>
+
+      <div class="menu-tabs gsap-fade-up" id="menuTabs">
+        <button class="menu-tab active" data-category="coffee">☕ Coffee</button>
+        <button class="menu-tab" data-category="specialty">✨ Specialty</button>
+        <button class="menu-tab" data-category="pastry">🥐 Pastries</button>
+        <button class="menu-tab" data-category="cold">🧊 Cold Brews</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Coffee -->
+        <div class="menu-card gsap-fade-up" data-category="coffee">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Classic Espresso</span>
+            <span class="menu-card-price">₹149</span>
+          </div>
+          <p class="menu-card-desc">Rich, bold double shot pulled from our single-origin beans.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Bold</span><span class="menu-tag">Hot</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="coffee">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Caramel Latte</span>
+            <span class="menu-card-price">₹219</span>
+          </div>
+          <p class="menu-card-desc">Velvety steamed milk with a drizzle of house-made caramel.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Sweet</span><span class="menu-tag">Popular</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="coffee">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Cappuccino</span>
+            <span class="menu-card-price">₹199</span>
+          </div>
+          <p class="menu-card-desc">Perfectly balanced espresso, steamed milk, and silky foam.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Classic</span><span class="menu-tag">Hot</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="coffee">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Flat White</span>
+            <span class="menu-card-price">₹229</span>
+          </div>
+          <p class="menu-card-desc">Micro-foam latte with a stronger espresso-to-milk ratio.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Smooth</span><span class="menu-tag">Hot</span></div>
+        </div>
+
+        <!-- Specialty -->
+        <div class="menu-card gsap-fade-up" data-category="specialty" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Rose Cardamom Latte</span>
+            <span class="menu-card-price">₹279</span>
+          </div>
+          <p class="menu-card-desc">Exotic blend of rose syrup, crushed cardamom, and espresso.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Exotic</span><span class="menu-tag">Signature</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="specialty" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Lavender Honey Mocha</span>
+            <span class="menu-card-price">₹299</span>
+          </div>
+          <p class="menu-card-desc">Delicate lavender, raw honey, and rich Belgian chocolate.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Floral</span><span class="menu-tag">Sweet</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="specialty" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Saffron Gold Latte</span>
+            <span class="menu-card-price">₹349</span>
+          </div>
+          <p class="menu-card-desc">Warm saffron-infused milk with pistachio and espresso.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Premium</span><span class="menu-tag">Signature</span></div>
+        </div>
+
+        <!-- Pastry -->
+        <div class="menu-card gsap-fade-up" data-category="pastry" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Butter Croissant</span>
+            <span class="menu-card-price">₹129</span>
+          </div>
+          <p class="menu-card-desc">Flaky, golden, baked fresh every morning with French butter.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Fresh</span><span class="menu-tag">Bakery</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="pastry" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Chocolate Brownie</span>
+            <span class="menu-card-price">₹159</span>
+          </div>
+          <p class="menu-card-desc">Dense, fudgy brownie made with 70% dark Belgian chocolate.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Rich</span><span class="menu-tag">Sweet</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="pastry" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Cinnamon Roll</span>
+            <span class="menu-card-price">₹179</span>
+          </div>
+          <p class="menu-card-desc">Warm, gooey cinnamon swirl with cream cheese frosting.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Warm</span><span class="menu-tag">Popular</span></div>
+        </div>
+
+        <!-- Cold Brews -->
+        <div class="menu-card gsap-fade-up" data-category="cold" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Classic Cold Brew</span>
+            <span class="menu-card-price">₹199</span>
+          </div>
+          <p class="menu-card-desc">18-hour steeped, smooth and refreshing with a clean finish.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Smooth</span><span class="menu-tag">Cold</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="cold" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Vanilla Bean Frappé</span>
+            <span class="menu-card-price">₹249</span>
+          </div>
+          <p class="menu-card-desc">Blended iced coffee with Madagascar vanilla and cream.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Iced</span><span class="menu-tag">Creamy</span></div>
+        </div>
+        <div class="menu-card gsap-fade-up" data-category="cold" style="display:none">
+          <div class="menu-card-top">
+            <span class="menu-card-name">Iced Matcha Latte</span>
+            <span class="menu-card-price">₹259</span>
+          </div>
+          <p class="menu-card-desc">Ceremonial-grade matcha whisked with oat milk over ice.</p>
+          <div class="menu-card-tags"><span class="menu-tag">Healthy</span><span class="menu-tag">Cold</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap gsap-fade-left">
+          <img src="assets/images/about-bg.png" alt="Interior of Brew & Bloom coffee shop" loading="lazy" />
+          <div class="about-image-overlay"></div>
+          <div class="about-badge">
+            <div class="number">7+</div>
+            <div class="label">Years of Craft</div>
+          </div>
+        </div>
+        <div class="about-content gsap-fade-right">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">Born from a Love<br>of Great Coffee</h2>
+          <p class="about-text">
+            What started as a small roastery in 2018 has grown into a beloved
+            neighborhood café. We source our beans directly from farms in
+            Coorg, Chikmagalur, and Colombia — roasting them in small batches
+            to bring out their unique character.
+          </p>
+          <p class="about-text">
+            Every cup is crafted by our passionate baristas who believe coffee
+            is more than a drink — it's a moment to pause, connect, and savor.
+          </p>
+          <div class="about-features">
+            <div class="about-feature"><span class="icon">🌿</span> Ethically Sourced</div>
+            <div class="about-feature"><span class="icon">🔥</span> Small-Batch Roasted</div>
+            <div class="about-feature"><span class="icon">☕</span> Expert Baristas</div>
+            <div class="about-feature"><span class="icon">♻️</span> Eco-Friendly Cups</div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Visit Us Today</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TEAM ═══ -->
+  <section class="team-section">
+    <div class="container">
+      <div class="section-header gsap-fade-up">
+        <span class="section-label">The Team</span>
+        <h2 class="section-title">Meet Our Baristas</h2>
+        <p class="section-subtitle">The passionate people behind every perfect cup.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card gsap-fade-up">
+          <div class="team-photo"><img src="assets/images/team.png" alt="Head Barista Arjun" loading="lazy" /></div>
+          <h4 class="team-name">Arjun Mehta</h4>
+          <p class="team-role">Head Barista</p>
+        </div>
+        <div class="team-card gsap-fade-up">
+          <div class="team-photo"><img src="assets/images/team.png" alt="Barista Priya" loading="lazy" /></div>
+          <h4 class="team-name">Priya Sharma</h4>
+          <p class="team-role">Latte Artist</p>
+        </div>
+        <div class="team-card gsap-fade-up">
+          <div class="team-photo"><img src="assets/images/team.png" alt="Pastry Chef Rohan" loading="lazy" /></div>
+          <h4 class="team-name">Rohan Das</h4>
+          <p class="team-role">Pastry Chef</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header gsap-fade-up">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Visit or Message Us</h2>
+        <p class="section-subtitle">We'd love to hear from you — walk in or reach out anytime.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info gsap-fade-left">
+          <div class="contact-info-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon">📍</div>
+              <div>
+                <h4 class="contact-card-title">Our Location</h4>
+                <p class="contact-card-text">42, MG Road, Koramangala<br>Bengaluru, Karnataka 560034</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">📞</div>
+              <div>
+                <h4 class="contact-card-title">Call Us</h4>
+                <p class="contact-card-text">+91 99999 99999</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">🕐</div>
+              <div>
+                <h4 class="contact-card-title">Working Hours</h4>
+                <p class="contact-card-text">Mon – Sat: 7:00 AM – 10:00 PM<br>Sunday: 8:00 AM – 9:00 PM</p>
+              </div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi!%20I'd%20like%20to%20place%20an%20order." class="btn btn-whatsapp" target="_blank" rel="noopener" id="contact-whatsapp-btn" style="justify-content:center; width:100%;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="map-wrapper gsap-fade-up">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5!2d77.62!3d12.93!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU1JzQ4LjAiTiA3N8KwMzcnMTIuMCJF!5e0!3m2!1sen!2sin!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Brew and Bloom location on Google Maps"></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form gsap-fade-right">
+          <h3>Send Us a Message</h3>
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Reservation / Feedback / Order" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">Brew <span>&</span> Bloom</div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Brew & Bloom. Crafted with ☕ and ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
